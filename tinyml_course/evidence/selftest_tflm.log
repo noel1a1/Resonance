@@ -1,0 +1,47 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+selftest Dec 14 2026 19:47:30 windows=606
+selftest 606/606 class match, 0 class mismatches
+max diff az_std abs=0.000549316 rel=9.54e-07
+max diff az_kurt abs=1.81198e-05 rel=0.000394
+max diff az_domfreq abs=0 rel=0
+max diff gx_std abs=0.00012207 rel=1.8e-06
+max diff gx_domfreq abs=0 rel=0
+feature us avg=1380 max=1658, tree us avg=1 max=13
+spectrum us (bands+zoom+peak) avg=859 max=1203, zoom+peak avg=837 max=1093 (sink 15102.746)
+ae parity 64 vectors, 0 int8 mismatches -> PASS
+ae us int8 kernel avg=80 max=260, quantise+kernel+score avg=87 max=138 (sink 504.582)
+tflm: ok model=3576 B arena=8192 B used=1012 B ops=FULLY_CONNECTED in scale=0.14678292 zp=-57 out scale=0.10015535 zp=-94
+tflm parity 64 vectors, 134 int8 mismatches -> FAIL
+tflm us invoke avg=67 max=379 arena used=1012 of 8192 B
+pipeline us (features+bands+AE+zoom+f1 tracker+tree) per window: all avg=2854 max=6395, steady state (window>=40) avg=2875 max=3026, windows over 45 ms: 0 of 606 -> FITS the 45 ms budget (sink 53326.117)
+pipeline class match 606/606, AE_READY from window 21, F1_VALID from 32, F1_COMMISSIONED from 304 (-1 = never in this data)
+seq windows=120 segments=6
+seq w=0 label=0 raw=0 state=0 want_raw=0 want_state=0
+seq w=20 label=2 raw=2 state=0 want_raw=2 want_state=0
+seq w=21 label=2 raw=2 state=2 want_raw=2 want_state=2
+seq w=40 label=0 raw=0 state=2 want_raw=0 want_state=2
+seq w=41 label=0 raw=0 state=0 want_raw=0 want_state=0
+seq w=60 label=1 raw=1 state=0 want_raw=1 want_state=0
+seq w=61 label=1 raw=1 state=1 want_raw=1 want_state=1
+seq w=80 label=0 raw=0 state=1 want_raw=0 want_state=1
+seq w=81 label=0 raw=0 state=0 want_raw=0 want_state=0
+seq w=101 label=0 raw=1 state=0 want_raw=1 want_state=0
+seq w=102 label=0 raw=0 state=0 want_raw=0 want_state=0
+seq raw match 120/120, state match 120/120
+seq raw class changes 6, state changes 4
+seq segment 0 label=0 start=0 delay raw=0 state=0
+seq segment 1 label=2 start=20 delay raw=0 state=1
+seq segment 2 label=0 start=40 delay raw=0 state=1
+seq segment 3 label=1 start=60 delay raw=0 state=1
+seq segment 4 label=0 start=80 delay raw=0 state=1
+seq segment 5 label=0 start=100 delay raw=0 state=0
+seq done PASS

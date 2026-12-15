@@ -1,0 +1,149 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+boot ok Dec 14 2026 19:47:53 role=slave id=1
+config ok chip=MPU6500 dlpf=3 accel=0 gyro=0 adlpf=3 (44.8 Hz)
+tflm: ok model=3576 B arena=8192 B used=1012 B ops=FULLY_CONNECTED in scale=0.14678292 zp=-57 out scale=0.10015535 zp=-94
+# T,tflm_windows,invoke_us,invoke_us_avg,invoke_us_max,arena_used,mismatches_vs_c_kernel,ae_ratio
+espnow: ready channel=1 mac=8C:4F:00:2F:A8:84 ps=0 (none)
+# W,node,sf,window,raw,state,flags,span_us,compute_us (FULL pipeline: features+AE+zoom+f1 tracker),bo_us,max_miss_us,delivered,queued,ae_ratio,f1_est,f1_drop
+commands: r = record mode on/off, 0/1/2 = label, n = noise estimate
+scan: not synced, listening on channel 1, then cycling 1..13 (1500 ms each)
+scan: locked on channel 1
+W,1,7,0,normal,normal,1,1269971,2815,606,29,1,0,0.000,nan,nan
+W,1,8,1,normal,normal,1,1269999,2343,47,1,1,0,0.000,nan,nan
+W,1,9,2,normal,normal,1,1269999,2354,434,2,1,0,0.000,nan,nan
+W,1,10,3,normal,normal,1,1269999,2342,397,2,1,0,0.000,nan,nan
+W,1,11,4,normal,normal,1,1270000,2354,387,1,1,0,0.000,nan,nan
+W,1,12,5,normal,normal,1,1269999,2342,395,2,1,0,0.000,nan,nan
+W,1,13,6,normal,normal,1,1270000,2354,270,1,1,0,0.000,nan,nan
+W,1,14,7,normal,normal,1,1269999,2342,435,2,1,0,0.000,nan,nan
+W,1,15,8,normal,normal,1,1269999,2352,46,2,1,0,0.000,nan,nan
+W,1,16,9,normal,normal,1,1270000,2342,343,1,1,0,0.000,nan,nan
+W,1,17,10,normal,normal,1,1269999,2354,339,2,1,0,0.000,nan,nan
+W,1,18,11,normal,normal,1,1270000,2342,307,1,1,0,0.000,nan,nan
+W,1,19,12,normal,normal,1,1270000,2354,314,1,1,0,0.000,nan,nan
+W,1,20,13,normal,normal,1,1269999,2342,284,2,1,0,0.000,nan,nan
+W,1,21,14,normal,normal,1,1270000,2354,164,1,1,0,0.000,nan,nan
+W,1,22,15,normal,normal,1,1269999,2342,281,2,1,0,0.000,nan,nan
+W,1,23,16,normal,normal,1,1269999,2354,615,2,1,0,0.000,nan,nan
+W,1,24,17,normal,normal,1,1270000,2342,233,1,1,0,0.000,nan,nan
+W,1,25,18,normal,normal,1,1269999,2354,451,2,1,0,0.000,nan,nan
+W,1,26,19,normal,normal,1,1269999,6859,205,2,1,0,0.000,nan,nan
+T,20,62,88,563,1012,37,0.000
+S,node=1,windows=20,synced=1,lost=0,beacons=20,free_runs=0,beacons_rejected=0,epoch_resyncs=0,polls_answered=19,polls_silent=2,tx_failed=0,windows_rejected=0,rx_invalid=0,rx_ignored=40
+S,rx_reject,bad_frame=0,bad_id=0,own_id=0,bad_mac=0,mac_mismatch=0,pins=1
+S,esp_now_send_fail=0,send_cb_fail=0,queue_overflow=0,prefiltered=0,peak_queue=0
+W,1,27,20,normal,normal,5,1269998,2978,214,2,1,0,0.920,nan,nan
+T,21,284,97,563,1012,50,0.920
+W,1,28,21,normal,normal,5,1269999,3097,53,1,1,0,0.370,nan,nan
+T,22,364,109,563,1012,52,0.370
+W,1,29,22,normal,normal,5,1269998,3073,160,2,1,0,0.491,nan,nan
+T,23,340,119,563,1012,52,0.491
+W,1,30,23,normal,normal,5,1269998,3093,156,2,1,0,0.642,nan,nan
+T,24,351,129,563,1012,53,0.642
+W,1,31,24,normal,normal,5,1269998,3073,154,2,1,0,0.920,nan,nan
+T,25,340,137,563,1012,53,0.920
+W,1,32,25,normal,normal,5,1269998,3097,159,2,1,0,1.263,nan,nan
+T,26,355,146,563,1012,63,1.263
+W,1,33,26,normal,normal,5,1269999,3077,112,1,1,0,0.886,nan,nan
+T,27,339,153,563,1012,63,0.886
+W,1,34,27,normal,normal,5,1269999,3093,104,1,1,0,0.902,nan,nan
+T,28,351,160,563,1012,65,0.902
+W,1,35,28,normal,normal,5,1269999,3073,124,1,1,0,1.022,nan,nan
+T,29,339,166,563,1012,67,1.022
+W,1,36,29,normal,normal,5,1269999,3097,139,1,1,0,0.841,nan,nan
+T,30,351,172,563,1012,67,0.841
+W,1,37,30,normal,normal,5,1269999,3069,46,1,1,0,0.693,nan,nan
+T,31,339,177,563,1012,74,0.693
+W,1,38,31,faulty,normal,4,1269999,3440,51,1,1,0,4227.863,nan,nan
+T,32,351,183,563,1012,74,4227.863
+W,1,39,32,faulty,faulty,4,1269998,3401,68,2,1,0,3514.115,nan,nan
+T,33,344,188,563,1012,74,3514.115
+W,1,40,33,faulty,faulty,4,1269999,3420,51,2,1,0,941.936,nan,nan
+T,34,356,193,563,1012,75,941.936
+W,1,41,34,faulty,faulty,4,1269999,3404,51,1,1,0,3557.070,nan,nan
+T,35,351,197,563,1012,76,3557.070
+W,1,42,35,faulty,faulty,4,1269999,3428,47,1,1,0,4916.735,nan,nan
+T,36,360,202,563,1012,77,4916.735
+W,1,43,36,faulty,faulty,4,1269998,3403,53,2,1,0,4425.730,nan,nan
+T,37,343,206,563,1012,77,4425.730
+W,1,44,37,faulty,faulty,4,1270000,3415,43,1,1,0,33.742,nan,nan
+T,38,356,209,563,1012,79,33.742
+W,1,45,38,normal,faulty,5,1269999,3401,653,1,1,0,0.491,nan,nan
+T,39,344,213,563,1012,80,0.491
+W,1,46,39,normal,normal,5,1269999,3412,64,1,1,0,0.551,nan,nan
+T,40,352,216,563,1012,89,0.551
+S,node=1,windows=40,synced=1,lost=0,beacons=40,free_runs=0,beacons_rejected=0,epoch_resyncs=0,polls_answered=39,polls_silent=2,tx_failed=0,windows_rejected=0,rx_invalid=0,rx_ignored=80
+S,rx_reject,bad_frame=0,bad_id=0,own_id=0,bad_mac=0,mac_mismatch=0,pins=1
+S,esp_now_send_fail=0,send_cb_fail=0,queue_overflow=0,prefiltered=0,peak_queue=0
+W,1,47,40,normal,normal,5,1269999,3387,50,2,1,0,0.745,nan,nan
+T,41,339,219,563,1012,101,0.745
+W,1,48,41,normal,normal,5,1269998,3409,53,2,1,0,0.359,nan,nan
+T,42,360,223,563,1012,101,0.359
+W,1,49,42,normal,normal,5,1269998,3393,644,2,1,0,0.906,nan,nan
+T,43,340,225,563,1012,101,0.906
+W,1,50,43,normal,normal,5,1269998,3413,674,2,1,0,0.835,nan,nan
+T,44,352,228,563,1012,101,0.835
+W,1,51,44,normal,normal,5,1269999,3392,51,1,1,0,0.604,nan,nan
+T,45,347,231,563,1012,101,0.604
+W,1,52,45,normal,normal,5,1269998,3413,50,2,1,0,0.800,nan,nan
+T,46,359,234,563,1012,101,0.800
+W,1,53,46,normal,normal,5,1269999,3387,53,2,1,0,1.439,nan,nan
+T,47,345,236,563,1012,101,1.439
+W,1,54,47,normal,normal,5,1269998,3413,678,2,1,0,0.690,nan,nan
+T,48,351,238,563,1012,101,0.690
+W,1,55,48,normal,normal,5,1269999,3391,51,1,1,0,1.073,nan,nan
+T,49,348,241,563,1012,102,1.073
+W,1,56,49,faulty,normal,4,1269998,3418,50,2,1,0,1196.009,nan,nan
+T,50,360,243,563,1012,102,1196.009
+W,1,57,50,faulty,faulty,4,1269999,3404,424,1,1,0,2416.342,nan,nan
+T,51,343,245,563,1012,102,2416.342
+W,1,58,51,faulty,faulty,4,1269999,3409,55,1,1,0,11200.675,nan,nan
+T,52,360,247,563,1012,111,11200.675
+W,1,59,52,faulty,faulty,4,1270000,3401,51,1,1,0,3264.024,nan,nan
+T,53,350,249,563,1012,118,3264.024
+W,1,60,53,faulty,faulty,4,1269999,3422,51,1,1,0,6540.422,nan,nan
+T,54,362,251,563,1012,118,6540.422
+W,1,61,54,faulty,faulty,4,1269998,3405,682,2,1,0,6135.073,nan,nan
+T,55,344,253,563,1012,119,6135.073
+W,1,62,55,normal,faulty,5,1269999,3421,51,1,1,0,1.049,nan,nan
+T,56,364,255,563,1012,119,1.049
+W,1,63,56,normal,normal,5,1269999,3388,55,1,1,0,1.384,nan,nan
+T,57,345,256,563,1012,119,1.384
+W,1,64,57,normal,normal,5,1270000,3414,51,1,1,0,0.473,nan,nan
+T,58,357,258,563,1012,119,0.473
+W,1,65,58,normal,normal,5,1269998,3385,54,2,1,0,0.611,nan,nan
+T,59,347,260,563,1012,121,0.611
+W,1,66,59,normal,normal,5,1269999,3401,55,1,1,0,0.780,nan,nan
+T,60,359,261,563,1012,121,0.780
+S,node=1,windows=60,synced=1,lost=0,beacons=60,free_runs=0,beacons_rejected=0,epoch_resyncs=0,polls_answered=59,polls_silent=2,tx_failed=0,windows_rejected=0,rx_invalid=0,rx_ignored=120
+S,rx_reject,bad_frame=0,bad_id=0,own_id=0,bad_mac=0,mac_mismatch=0,pins=1
+S,esp_now_send_fail=0,send_cb_fail=0,queue_overflow=0,prefiltered=0,peak_queue=0
+W,1,67,60,normal,normal,5,1269999,3385,59,1,1,0,0.631,nan,nan
+T,61,347,263,563,1012,121,0.631
+W,1,68,61,normal,normal,5,1269999,3413,699,1,1,0,0.744,nan,nan
+T,62,351,264,563,1012,121,0.744
+W,1,69,62,normal,normal,5,1269999,3393,699,1,1,0,0.584,nan,nan
+T,63,339,265,563,1012,134,0.584
+W,1,70,63,normal,normal,5,1269998,3412,694,2,1,0,0.882,nan,nan
+T,64,351,267,563,1012,134,0.882
+W,1,71,64,normal,normal,5,1269999,3389,674,1,1,0,2.210,nan,nan
+T,65,339,268,563,1012,151,2.210
+W,1,72,65,normal,normal,5,1269998,3420,678,2,1,0,0.530,nan,nan
+T,66,355,269,563,1012,151,0.530
+W,1,73,66,normal,normal,5,1269999,3397,628,1,1,0,0.261,nan,nan
+T,67,343,270,563,1012,162,0.261
+W,1,74,67,normal,normal,5,1269998,3413,661,2,1,0,0.744,nan,nan
+T,68,351,271,563,1012,162,0.744
+W,1,75,68,normal,normal,5,1269998,3393,624,2,1,0,0.886,nan,nan
+T,69,339,272,563,1012,163,0.886
+W,1,76,69,normal,normal,5,1269998,3413,558,2,1,0,1.897,nan,nan
+T,70,351,273,563,1012,163,1.897

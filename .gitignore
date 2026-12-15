@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv/
+.venv-tinyml/
+venv/
+*.tflite
+!models/tinyml/*.tflite
+data/raw/
+data/processed/
+.vscode/
+*.log
+# long-run caches, logs and --small outputs of models/training scripts (see models/training/cachedir.py)
+.cache/
+
+# TinyML course submission: keep the converted models and the board logs
+!tinyml_course/models/*.tflite
+!tinyml_course/DEMO and PPT/*.tflite
+!tinyml_course/evidence/
+!tinyml_course/evidence/*.log
